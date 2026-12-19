@@ -1,0 +1,233 @@
+
+---
+const titulo = "Contacto";
+---
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{titulo} | Tienda Austro</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f6f1;
+      color: #3b3029;
+    }
+
+    header {
+      background: #713f2b;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    nav {
+      background: #4e2b1e;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #e8c49a;
+    }
+
+    .portada {
+      background: linear-gradient(120deg, #713f2b, #a66b48);
+      color: white;
+      padding: 65px 20px;
+      text-align: center;
+    }
+
+    .portada h2 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .portada p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .contenedor {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .tarjeta {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .icono {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .tarjeta h3 {
+      color: #713f2b;
+      margin-bottom: 12px;
+      font-size: 22px;
+    }
+
+    .tarjeta p {
+      line-height: 1.7;
+    }
+
+    .formulario {
+      max-width: 650px;
+      margin: 0 auto 50px;
+      background: white;
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    .formulario h3 {
+      color: #713f2b;
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 25px;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 7px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #d5c5b8;
+      border-radius: 7px;
+      font-family: Arial, sans-serif;
+      font-size: 15px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 14px;
+      background: #713f2b;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #4e2b1e;
+    }
+
+    footer {
+      background: #4e2b1e;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Tienda Austro</h1>
+    <p>Artesanía y cultura de nuestra tierra</p>
+  </header>
+
+  <nav>
+    <a href="/">Inicio</a>
+    <a href="/#productos">Productos</a>
+    <a href="/#productos">Categorías</a>
+    <a href="/nosotros/">Nosotros</a>
+    <a href="/contacto/">Contacto</a>
+  </nav>
+
+  <section class="portada">
+    <h2>Estamos para ayudarte</h2>
+    <p>Será un gusto atenderte y resolver tus inquietudes.</p>
+  </section>
+
+  <main>
+    <section class="contenedor">
+
+      <article class="tarjeta">
+        <div class="icono">✉️</div>
+        <h3>Correo electrónico</h3>
+        <p>Escríbenos para realizar tus consultas.</p>
+        <p>contacto@tiendaaustro.com</p>
+      </article>
+
+      <article class="tarjeta">
+        <div class="icono">🛍️</div>
+        <h3>Información</h3>
+        <p>Consulta sobre nuestros productos, artesanías y disponibilidad.</p>
+      </article>
+
+      <article class="tarjeta">
+        <div class="icono">🤝</div>
+        <h3>Atención al cliente</h3>
+        <p>Queremos ofrecerte una experiencia de compra sencilla y agradable.</p>
+      </article>
+
+    </section>
+
+    <section class="formulario">
+      <h3>Envíanos un mensaje</h3>
+
+      <form action="mailto:contacto@tiendaaustro.com" method="POST" enctype="text/plain">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required />
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" name="correo" placeholder="ejemplo@gmail.com" required />
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu consulta..." required></textarea>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Tienda Austro - Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
